@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Geophysics &amp; Geomodeling Lab, UTPB</title>
-  <meta name="description" content="Research areas of the UTPB Geophysics &amp; Geomodeling Lab: seismic rock physics, machine learning, 3D/4D geomodeling, CCUS, induced seismicity, and geothermal energy.">
+  <meta name="description" content="Research of the UTPB Geophysics &amp; Geomodeling Lab: seismic inversion and rock physics, 3D/4D earth modeling and predictive simulation, and GeoAI, applied to energy resources, carbon storage, induced seismicity, geothermal energy, critical minerals, and near-surface systems.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%2316243A'/%3E%3Cpath%20d='M4%2016h5c2%200%202-7%204-7s2%2014%204%2014%202-10%204-10%202%205%204%205h3'%20fill='none'%20stroke='%23E2541B'%20stroke-width='2.2'%20stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,90 +49,167 @@
     <div class="container">
       <p class="kicker kicker-light">What we study</p>
       <h1>Research</h1>
-      <p class="dek">Six connected research areas, one goal: predictive models of the subsurface.</p>
+      <p class="dek">Three research thrusts, one workflow: from subsurface characterization to predictive modeling.</p>
     </div>
   </section>
 
   <main id="main">
 
+    <!-- Research philosophy and thrusts -->
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <p class="lead">Our research sits at the intersection of geophysics, rock physics, and artificial intelligence. We develop quantitative workflows that turn seismic and well data into predictive 3D and 4D models of the subsurface, and we apply these models to carbon storage, induced seismicity, energy exploration, geothermal systems, and critical minerals. Much of our work centers on the Permian Basin of West Texas, with additional projects in the North Sea, Australia, and Korea.</p>
+          <p class="kicker">Research philosophy</p>
+          <h2>From subsurface characterization to predictive modeling</h2>
+          <p class="lead">Real-world geoscientific problems drive methodological innovation in our lab. We integrate geophysical observations, rock physics, inversion, geostatistical modeling, and machine learning to characterize heterogeneous subsurface systems and predict how they respond to natural and human-induced processes.</p>
+          <p>Our work is organized around three methodological thrusts that share one workflow. We apply them to energy resources, geological carbon storage, induced seismicity, geothermal energy, critical minerals, and near-surface environmental systems, with projects in the Permian Basin and elsewhere in Texas, the North Sea, Australia, and Korea.</p>
         </div>
 
         <article class="theme">
           <div class="theme-text">
-            <p class="kicker">Rock physics</p>
-            <h3>Seismic rock physics and quantitative interpretation</h3>
-            <p>We establish statistical and physics-based relationships between rock properties (total organic carbon, brittleness, permeability, mineralogy) and seismic properties (velocity, density, anisotropy, AVO attributes). These rock physics models enable quantitative interpretation of 3D seismic data for reservoir characterization, with extensive applications to the Wolfcamp Shale and other Permian Basin formations.</p>
+            <p class="kicker">Thrust I</p>
+            <h3>Seismic Inversion, Rock Physics, and Multiphysics Imaging</h3>
+            <p class="thrust-question">How can complementary geophysical measurements be combined to reduce nonuniqueness and estimate subsurface properties reliably?</p>
+            <h4 class="thrust-label">What we do</h4>
+            <p>We quantify the physical links between geophysical responses and rock and fluid properties. Our work spans statistical rock physics of organic-rich shales (elastic properties, anisotropy, mineralogy, and organic content), seismic AVO inversion and time-lapse (4D) monitoring of fluid-related changes, and ambient-noise seismic interferometry and inversion, from an enhanced geothermal system site to the lithosphere beneath the Korean Peninsula.</p>
+            <h4 class="thrust-label">Where we're heading</h4>
+            <p>Machine learning-assisted multiphysics joint inversion that combines seismic, electrical resistivity, electromagnetic, and potential-field data with geological and petrophysical constraints. We start with electrical resistivity, gravity, and passive seismic measurements from student-led field surveys, and test the results against synthetic models, borehole data, and independent geological constraints.</p>
+            <h4 class="thrust-label">Key publications</h4>
+            <ul class="key-pubs">
+              <li><a href="https://doi.org/10.1016/j.geoen.2023.211631" target="_blank" rel="noopener">Lee &amp; Lumley (2023)</a>, shale rock properties and seismic anisotropy, <em>Geoenergy Science and Engineering</em></li>
+              <li><a href="https://doi.org/10.1016/j.jseaes.2023.105728" target="_blank" rel="noopener">Song et al. (2023)</a>, lithospheric velocity and density model of the Korean Peninsula from ambient seismic noise, <em>Journal of Asian Earth Sciences</em></li>
+            </ul>
           </div>
-          <img src="images/fig-rock-physics.png" alt="Rock physics crossplots relating Lame parameters and Poisson ratio to mineralogic brittleness index" style="border-radius:8px;border:1px solid var(--line);">
+          <a class="zoom" href="images/fig-rock-physics.png"><img src="images/fig-rock-physics.png" alt="Rock physics crossplots relating Lame parameters and Poisson ratio to mineralogic brittleness index" style="border-radius:8px;border:1px solid var(--line);background:#fff;"></a>
         </article>
 
         <article class="theme">
           <div class="theme-text">
-            <p class="kicker">Machine learning</p>
-            <h3>Machine learning and AI for the geosciences</h3>
-            <p>We develop interpretable and physics-constrained machine learning methods for subsurface problems, including S-wave velocity log prediction with depth-constrained recurrent neural networks, Shapley value regression for explainable property estimation, and physics-informed neural networks (PINNs). Our goal is to make AI predictions accurate, explainable, and consistent with physical laws.</p>
+            <p class="kicker">Thrust II</p>
+            <h3>3D/4D Earth Modeling and Predictive Simulation</h3>
+            <p class="thrust-question">How can integrated subsurface models move from static descriptions of geological heterogeneity to predictions of dynamic processes?</p>
+            <h4 class="thrust-label">What we do</h4>
+            <p>We build basin-scale 3D models of elastic, petrophysical, and geomechanical properties by integrating seismic data, well logs, core measurements, and geological interpretation through geostatistics. Our work includes basin-scale 3D earth models built from 542 wells, an S-wave velocity model of the Delaware Basin for earthquake relocation, 3D and 4D mechanical earth models for fluid injection monitoring, and integrated characterization of carbonate storage complexes for the DOE-funded Permian Basin CarbonSAFE project.</p>
+            <h4 class="thrust-label">Where we're heading</h4>
+            <p>Coupling probabilistic geomodels with simulations of fluid flow, heat transport, and geomechanics, and updating them with time-lapse geophysical observations. Our long-term goal is subsurface digital twins that connect field observations, geomodels, simulation, and data-driven model updating.</p>
+            <h4 class="thrust-label">Key publications</h4>
+            <ul class="key-pubs">
+              <li><a href="https://doi.org/10.1016/j.ijggc.2026.104812" target="_blank" rel="noopener">Pothana et al. (2026)</a>, reservoir-seal petrophysics for CO2 storage from sparse legacy logs, <em>International Journal of Greenhouse Gas Control</em></li>
+              <li><a href="https://doi.org/10.1016/j.geoen.2026.214878" target="_blank" rel="noopener">Kim et al. (2027)</a>, a geothermal reservoir quality index for hot sedimentary aquifers, <em>Geoenergy Science and Engineering</em></li>
+            </ul>
           </div>
-          <img src="images/fig-machine-learning.png" alt="Deep learning architecture with bidirectional LSTM layers and squeeze-and-excitation blocks for log prediction" style="border-radius:8px;border:1px solid var(--line);">
+          <a class="zoom" href="images/fig-geomodeling.png"><img src="images/fig-geomodeling.png" alt="Basin-scale 3D S-wave velocity model of the Delaware Basin" style="border-radius:8px;border:1px solid var(--line);background:#fff;"></a>
         </article>
 
         <article class="theme">
           <div class="theme-text">
-            <p class="kicker">Geomodeling</p>
-            <h3>3D and 4D geological and geomechanical modeling</h3>
-            <p>We build basin-scale 3D models of elastic and geomechanical properties by integrating well logs, seismic data, and geostatistics. These models serve as digital twins of subsurface energy systems and support earthquake relocation, brittleness mapping, fluid injection analysis, and reservoir simulation across the Delaware Basin, Midland Basin, and Central Basin Platform.</p>
+            <p class="kicker">Thrust III</p>
+            <h3>GeoAI and Multimodal Data Integration</h3>
+            <p class="thrust-question">How can machine learning integrate sparse, heterogeneous geoscience data while staying physically consistent, interpretable, and transferable across geological settings?</p>
+            <h4 class="thrust-label">What we do</h4>
+            <p>Our machine learning research has grown from unsupervised clustering of seismic attributes to interpretable deep learning with Shapley value regression for rock property prediction, and to bidirectional LSTM and depth-ordered recurrent neural networks that predict S-wave velocity and geomechanical properties from conventional well logs across the Permian Basin.</p>
+            <h4 class="thrust-label">Where we're heading</h4>
+            <p>Physics-informed, explainable, and uncertainty-aware GeoAI that fuses geophysical data, well logs, geological maps, remote sensing, and sensor data, and transfers across geological settings. GeoAI also supports the other two thrusts, from joint inversion to property modeling, dynamic prediction, and model updating.</p>
+            <h4 class="thrust-label">Key publications</h4>
+            <ul class="key-pubs">
+              <li><a href="https://doi.org/10.1306/02072221021" target="_blank" rel="noopener">Lee, Lumley &amp; Lim (2022)</a>, TOC estimation with Shapley value regression and deep learning, <em>AAPG Bulletin</em></li>
+              <li><a href="https://doi.org/10.1111/1365-2478.13527" target="_blank" rel="noopener">Lee et al. (2024)</a>, basin-scale prediction of S-wave sonic logs, <em>Geophysical Prospecting</em></li>
+              <li><a href="https://doi.org/10.1190/geo2024-0030.1" target="_blank" rel="noopener">Lee et al. (2025)</a>, S-wave velocity and geomechanical properties with depth-ordered recurrent neural networks, <em>Geophysics</em></li>
+            </ul>
           </div>
-          <img src="images/fig-geomodeling.png" alt="Basin-scale 3D S-wave velocity model of the Delaware Basin" style="border-radius:8px;border:1px solid var(--line);">
-        </article>
-
-        <article class="theme">
-          <div class="theme-text">
-            <p class="kicker">CCUS</p>
-            <h3>Carbon capture, utilization, and storage</h3>
-            <p>As Co-PI of the DOE-funded Permian Regional CarbonSAFE Hub project, we characterize deep carbonate storage complexes in the Delaware Basin by integrating seismic interpretation, petrophysics, and static reservoir modeling. We also study time-lapse (4D) seismic monitoring of CO2 injection, including feasibility analysis for CO2-EOR and storage in the Permian Basin and plume imaging research at the Sleipner site in the North Sea.</p>
-          </div>
-          <img src="images/fig-ccus.png" alt="3D density model across a storage complex with seismic cross sections" style="border-radius:8px;border:1px solid var(--line);">
-        </article>
-
-        <article class="theme">
-          <div class="theme-text">
-            <p class="kicker">Induced seismicity</p>
-            <h3>Induced seismicity and subsurface monitoring</h3>
-            <p>We investigate the links between fluid injection and induced earthquakes in West Texas. Building on our work with the Texas Seismological Network (TexNet) at the Bureau of Economic Geology, we construct 3D velocity and brittleness models that improve earthquake relocation and illuminate the geomechanical conditions controlling seismicity in the Permian Basin.</p>
-          </div>
-          <img src="images/fig-induced-seismicity.png" alt="3D subsurface model of the Permian Basin with relocated earthquakes and well-log cross sections" style="border-radius:8px;border:1px solid var(--line);">
-        </article>
-
-        <article class="theme">
-          <div class="theme-text">
-            <p class="kicker">Geothermal</p>
-            <h3>Geothermal energy and emerging applications</h3>
-            <p>In collaboration with Hanyang University, we delineate geothermal prospects in hot sedimentary aquifers of the Cooper-Eromanga Basin, Australia, using seismic inversion, geostatistical modeling, and a geothermal reservoir quality index. We also explore how geothermal heterogeneity influences CO2 storage capacity.</p>
-          </div>
-          <img src="images/fig-geothermal.png" alt="3D P-impedance model with well control across the Cooper-Eromanga Basin geothermal prospect" style="border-radius:8px;border:1px solid var(--line);">
-        </article>
-
-        <article class="theme">
-          <div class="theme-text">
-            <p class="kicker">Critical minerals</p>
-            <h3>Brine-hosted critical minerals</h3>
-            <p>We screen deep formation brines for lithium, boron, and potash, all on the U.S. critical minerals list. Combining legacy well logs and core analyses with public brine chemistry, we estimate pore volume, brine concentration, temperature, and deliverability to rank carbonate brine systems beneath Texas unconventional plays, such as the Edwards Group beneath the Eagle Ford and the Smackover Formation beneath the Haynesville. The goal is to show where existing wells and water infrastructure could be reused for critical mineral production, with geothermal heat as a possible co-product.</p>
-          </div>
-          <a class="zoom" href="images/fig-critical-minerals.png"><img src="images/fig-critical-minerals.png" alt="Map of South Texas showing Edwards Group wells beneath the Eagle Ford, plotted at county centroids, and USGS Edwards brine analyses sized by lithium concentration" style="border-radius:8px;border:1px solid var(--line);background:#fff;"></a>
+          <a class="zoom" href="images/fig-machine-learning.png"><img src="images/fig-machine-learning.png" alt="Deep learning architecture with bidirectional LSTM layers and squeeze-and-excitation blocks for log prediction" style="border-radius:8px;border:1px solid var(--line);background:#fff;"></a>
         </article>
       </div>
     </section>
 
+    <!-- Integrated workflow -->
+    <section class="section section-alt">
+      <div class="container">
+        <p class="kicker">Integrated workflow</p>
+        <h2>How the thrusts connect</h2>
+        <p style="max-width: 75ch;">In a typical project, field and legacy data feed inversion, inversion results constrain 3D geomodels, and geomodels drive simulations that new observations test and update.</p>
+        <ol class="workflow">
+          <li>
+            <span class="step-num">01</span>
+            <h3>Field and legacy data</h3>
+            <p>Seismic, electrical resistivity, gravity, well logs, cores, and geological observations</p>
+          </li>
+          <li>
+            <span class="step-num">02</span><span class="step-tag">Thrust I</span>
+            <h3>Multiphysics inversion</h3>
+            <p>Subsurface structure and physical properties</p>
+          </li>
+          <li>
+            <span class="step-num">03</span><span class="step-tag">Thrust II</span>
+            <h3>3D geomodeling</h3>
+            <p>Heterogeneous property models with uncertainty</p>
+          </li>
+          <li>
+            <span class="step-num">04</span><span class="step-tag">Thrust II</span>
+            <h3>Dynamic simulation</h3>
+            <p>Fluid flow, heat transport, and geomechanics</p>
+          </li>
+          <li>
+            <span class="step-num">05</span><span class="step-tag">Thrust II</span>
+            <h3>Monitoring and updating</h3>
+            <p>Repeat observations test and update predictions</p>
+          </li>
+        </ol>
+        <p class="workflow-bar"><span class="step-tag">Thrust III</span> GeoAI supports data fusion, inversion, prediction, and uncertainty quantification at every step.</p>
+      </div>
+    </section>
+
+    <!-- Applications -->
+    <section class="section">
+      <div class="container">
+        <p class="kicker">Applications</p>
+        <h2>Where we apply our methods</h2>
+        <div class="grid-3" style="margin-top: 2rem;">
+          <div class="card app-card">
+            <a class="zoom" href="images/news-2026-08-image-poster-full.jpg"><img class="photo" src="images/news-2026-08-image-poster.jpg" alt="Lab members with a poster on integrated 3D petrophysical and velocity modeling at the Central Basin Platform-Midland Basin boundary, IMAGE 2026" loading="lazy"></a>
+            <h3>Energy resources</h3>
+            <p>Reservoir characterization, petrophysics, and sweet-spot identification in conventional and unconventional plays, from the Wolfcamp shales of the Midland Basin to the Central Basin Platform and the Delaware Basin.</p>
+          </div>
+          <div class="card app-card">
+            <a class="zoom" href="images/fig-ccus.png"><img src="images/fig-ccus.png" alt="3D density model across a storage complex with seismic cross sections" loading="lazy"></a>
+            <h3>Geological carbon storage</h3>
+            <p>Characterization of deep carbonate storage complexes in the Delaware Basin for the DOE-funded Permian Basin CarbonSAFE project, seismic monitoring for CO2-EOR and storage, and CO2 plume imaging at the Sleipner site in the North Sea.</p>
+          </div>
+          <div class="card app-card">
+            <a class="zoom" href="images/fig-induced-seismicity.png"><img src="images/fig-induced-seismicity.png" alt="3D subsurface model of the Permian Basin with relocated earthquakes and well-log cross sections" loading="lazy"></a>
+            <h3>Induced seismicity</h3>
+            <p>3D velocity and brittleness models that improve earthquake relocation and clarify the geomechanical conditions controlling seismicity in West Texas, building on our work with TexNet at the Bureau of Economic Geology.</p>
+          </div>
+          <div class="card app-card">
+            <a class="zoom" href="images/fig-geothermal.png"><img src="images/fig-geothermal.png" alt="3D P-impedance model with well control across the Cooper-Eromanga Basin geothermal prospect" loading="lazy"></a>
+            <h3>Geothermal energy</h3>
+            <p>With Hanyang University, seismic inversion and geostatistical modeling of hot sedimentary aquifers in the Cooper-Eromanga Basin, Australia, and the effect of geothermal heterogeneity on CO2 storage capacity.</p>
+          </div>
+          <div class="card app-card">
+            <a class="zoom" href="images/fig-critical-minerals.png"><img src="images/fig-critical-minerals.png" alt="Map of South Texas showing Edwards Group wells beneath the Eagle Ford, plotted at county centroids, and USGS Edwards brine analyses sized by lithium concentration" loading="lazy"></a>
+            <h3>Critical minerals</h3>
+            <p>Screening of lithium, boron, and potash in deep carbonate brines beneath Texas unconventional plays, using legacy well data and public brine chemistry to show where existing wells and water infrastructure could be reused.</p>
+          </div>
+          <div class="card app-card">
+            <a class="zoom" href="images/lab-instrument-work-full.jpg"><img class="photo" src="images/lab-instrument-work.jpg" alt="Jerrika Stark and Toby Ude-Akpeh setting up a field instrument in the lab" loading="lazy"></a>
+            <h3>Near-surface and environmental systems <span class="emerging">Emerging</span></h3>
+            <p>Student-led electrical resistivity, gravity, and passive seismic surveys that extend our inversion and modeling methods to groundwater systems, shallow geothermal resources, and geotechnical and environmental site characterization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
     <section class="section section-alt">
       <div class="container">
         <p class="kicker">Infrastructure</p>
-        <h2>Facilities and software</h2>
+        <h2>Field and computational capabilities</h2>
         <div class="split" style="margin-top: 1.5rem;">
           <div>
-            <p>Our lab operates GPU-accelerated high-performance Windows workstations and high-performance computing clusters that support deep learning, seismic inversion, and basin-scale 3D modeling, funded through the UT System STARs program. Students gain hands-on experience with industry-standard software through academic partnerships, along with well log and seismic data access through regional operators and software vendors.</p>
+            <h3>Field instruments</h3>
+            <p>A gravimeter, an electrical resistivity meter, and Raspberry Pi-based seismometers support student-led field surveys, passive seismic recording, and hands-on demonstrations in courses and outreach.</p>
+            <h3 style="margin-top: 1.6rem;">Computing and software</h3>
+            <p>GPU-accelerated high-performance workstations and computing clusters, funded through the UT System STARs program, support deep learning, seismic inversion, and basin-scale 3D modeling. Students gain hands-on experience with industry-standard software through academic partnerships, along with well log and seismic data access through regional operators and software vendors.</p>
             <ul class="chips" aria-label="Software">
               <li>Petrel</li>
               <li>Techlog</li>
@@ -183,6 +260,14 @@
             <p>Science and Technology Acquisition and Retention (STARs) Program, The University of Texas System, 2024, $200,000.</p>
           </li>
         </ul>
+        <div class="callout" style="margin-top: 2.5rem;">
+          <p class="kicker">Collaboration</p>
+          <h2>Collaborate with us</h2>
+          <p style="max-width: 75ch;">We welcome collaborations with researchers in the geosciences, engineering, and data science, and with industry and government partners. Our group builds on consortium-based and multi-institutional research, including the UT Dallas 3D+4D Seismic Research Consortium, the Texas Seismological Network (TexNet) at the Bureau of Economic Geology, and DOE-funded projects with university and industry partners.</p>
+          <div class="contact-links">
+            <a class="btn" href="mailto:lee_j@utpb.edu?subject=Research%20collaboration">Contact Dr. Lee</a>
+          </div>
+        </div>
       </div>
     </section>
 

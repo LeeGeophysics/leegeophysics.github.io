@@ -536,6 +536,107 @@ ul { padding-left: 1.2rem; }
 .theme:last-of-type { border-bottom: none; }
 .theme:nth-of-type(even) .theme-text { order: 2; }
 .theme h3 { font-size: 1.35rem; }
+.theme > .zoom { align-self: start; position: sticky; top: 96px; }
+
+/* ---------- Research thrusts ---------- */
+
+.thrust-question {
+  font-style: italic;
+  color: var(--slate);
+  border-left: 3px solid var(--accent);
+  padding-left: 0.9rem;
+}
+.thrust-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  margin: 1.3rem 0 0.4rem;
+}
+.key-pubs { list-style: none; padding: 0; margin: 0; font-size: 0.92rem; }
+.key-pubs li { padding: 0.2rem 0; }
+
+.workflow {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.2rem;
+}
+.workflow li {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.1rem 1.1rem 1.2rem;
+}
+.workflow li + li::before {
+  content: "\2192";
+  position: absolute;
+  left: -1.05rem;
+  top: 50%;
+  width: 0.9rem;
+  text-align: center;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-weight: 700;
+}
+.workflow h3 { font-size: 1rem; margin: 0.45rem 0 0.35rem; }
+.workflow p { font-size: 0.9rem; color: var(--slate); margin: 0; }
+.step-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.step-tag {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  padding: 0.08rem 0.35rem;
+  margin-left: 0.5rem;
+  white-space: nowrap;
+}
+.workflow-bar {
+  margin: 1.2rem 0 0;
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.9rem 1.1rem;
+}
+.workflow-bar .step-tag { margin: 0 0.5rem 0 0; background: var(--surface); }
+
+.app-card .zoom { margin-bottom: 1rem; }
+.app-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.app-card img.photo { object-fit: cover; }
+.emerging {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  background: var(--accent-soft);
+  border-radius: 4px;
+  padding: 0.12rem 0.4rem;
+  vertical-align: middle;
+}
 
 .figure-ph {
   aspect-ratio: 4 / 3;
@@ -785,6 +886,8 @@ ul { padding-left: 1.2rem; }
   .grid-3 { grid-template-columns: 1fr 1fr; }
   .split, .pi-grid, .contact-grid, .theme { grid-template-columns: 1fr; }
   .theme:nth-of-type(even) .theme-text { order: 0; }
+  .workflow { grid-template-columns: 1fr; }
+  .workflow li + li::before { content: "\2193"; left: 50%; top: -1.1rem; transform: translateX(-50%); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .recruit .container { grid-template-columns: 1fr; }
   .photo-ph { max-width: 240px; }
